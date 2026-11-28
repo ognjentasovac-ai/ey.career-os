@@ -25,6 +25,7 @@ import {
   RefreshCw,
   Lock,
   CheckCircle2,
+  Workflow,
 } from "lucide-react";
 import { useStore, type SyncStatus } from "@/lib/store";
 import { SCENARIOS, currentPosition, computeMetrics } from "@/lib/calculations";
@@ -44,6 +45,7 @@ import { Scenarios } from "./modules/Scenarios";
 import { AnnualReview } from "./modules/AnnualReview";
 import { Statements } from "./modules/Statements";
 import { Training } from "./modules/Training";
+import { DealPlaybook } from "./modules/DealPlaybook";
 
 type TabKey =
   | "home"
@@ -53,6 +55,7 @@ type TabKey =
   | "deals"
   | "statements"
   | "training"
+  | "playbook"
   | "network"
   | "education"
   | "compensation"
@@ -71,6 +74,7 @@ const NAV: {
   { key: "timeline", label: "Career Timeline", icon: <GitBranch size={16} />, group: "Overview" },
   { key: "statements", label: "3-Statement Lab", icon: <Layers3 size={16} />, group: "Training" },
   { key: "training", label: "Modeling Academy", icon: <BookOpenCheck size={16} />, group: "Training" },
+  { key: "playbook", label: "PE Deal Playbook", icon: <Workflow size={16} />, group: "Training" },
   { key: "skills", label: "Skill Tree", icon: <Network size={16} />, group: "Development" },
   { key: "deals", label: "Deal Experience", icon: <Briefcase size={16} />, group: "Development" },
   { key: "network", label: "Network CRM", icon: <Users size={16} />, group: "Development" },
@@ -130,6 +134,7 @@ export function Shell() {
       {tab === "timeline" && <Timeline />}
       {tab === "statements" && <Statements />}
       {tab === "training" && <Training />}
+      {tab === "playbook" && <DealPlaybook />}
       {tab === "skills" && <SkillTree />}
       {tab === "deals" && <DealTracker />}
       {tab === "network" && <NetworkCRM />}

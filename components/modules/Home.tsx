@@ -16,6 +16,7 @@ import {
   CalendarCheck,
   Search,
   ArrowRight,
+  Workflow,
 } from "lucide-react";
 
 interface Tool {
@@ -31,6 +32,7 @@ const TOOLS: Tool[] = [
   { key: "timeline", title: "Career Timeline", desc: "Svaki korak od EY analitičara do PE Partnera, 2026–2041.", icon: <GitBranch size={20} />, group: "Pregled" },
   { key: "statements", title: "3-Statement Lab", desc: "Čitaj prave izveštaje, analiziraj firmu, vežbaj EY case veštine.", icon: <Layers3 size={20} />, group: "Trening" },
   { key: "training", title: "Modeling Academy", desc: "Odabrani besplatni kursevi za majstorstvo finansijskog modeliranja.", icon: <BookOpenCheck size={20} />, group: "Trening" },
+  { key: "playbook", title: "PE Deal Playbook", desc: "8 faza, 30 skillova — od screeninga do izlaza, sa kontrolama i Claude promptovima.", icon: <Workflow size={20} />, group: "Trening" },
   { key: "skills", title: "Skill Tree", desc: "Prati 19 veština koje se slažu u Partner-level majstorstvo.", icon: <Network size={20} />, group: "Razvoj" },
   { key: "deals", title: "Deal Experience", desc: "Beleži svaku transakciju ka 10 koje su ti potrebne.", icon: <Briefcase size={20} />, group: "Razvoj" },
   { key: "network", title: "Network CRM", desc: "Gradi i neguj odnose koji otvaraju vrata.", icon: <Users size={20} />, group: "Razvoj" },
